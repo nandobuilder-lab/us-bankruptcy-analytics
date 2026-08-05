@@ -92,7 +92,7 @@ def _write_card(manifest, coverage, latest) -> None:
     total, ch7, ch11, ch13, biz, nonbiz = latest
 
     lines = [
-        "# US Bankruptcy Filings, 2007–2026",
+        "# US Courts Bankruptcy Filings, 2007–2026",
         "",
         f"Quarterly bankruptcy filing statistics published by the **Administrative Office of the "
         f"US Courts**, covering **{n_rel} quarterly releases** from {lo.replace('_',' ')} to "

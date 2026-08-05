@@ -6,7 +6,7 @@ analysis-ready database, a set of research notebooks, a written report, and a li
 **[Live dashboard](https://bankruptcy-dashboard.vercel.app)** ·
 **[Written report](https://bankruptcy-dashboard.vercel.app/report)** ·
 **[Slide presentation](https://bankruptcy-dashboard.vercel.app/presentation.html)** ·
-**[Dataset on Kaggle](#)**
+**[Dataset on Kaggle](https://www.kaggle.com/datasets/nandobuilder/us-courts-bankruptcy-filings-20072026)**
 
 > This repository holds the **data pipeline and analysis**. The dashboard that renders it lives in
 > a separate repository: [nandobuilder-lab/bankruptcy-dashboard](https://github.com/nandobuilder-lab/bankruptcy-dashboard).
