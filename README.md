@@ -8,6 +8,9 @@ analysis-ready database, a set of research notebooks, a written report, and a li
 **[Slide presentation](https://bankruptcy-dashboard.vercel.app/presentation.html)** ·
 **[Dataset on Kaggle](#)**
 
+> This repository holds the **data pipeline and analysis**. The dashboard that renders it lives in
+> a separate repository: [nandobuilder-lab/bankruptcy-dashboard](https://github.com/nandobuilder-lab/bankruptcy-dashboard).
+
 ---
 
 ## Why this exists
@@ -135,7 +138,7 @@ University of Michigan consumer sentiment is permitted with attribution:
 *Surveys of Consumers, University of Michigan, University of Michigan: Consumer Sentiment © [UMCSENT],
 retrieved from FRED, Federal Reserve Bank of St. Louis.*
 
-**Code — MIT.** See [LICENSE](LICENSE).
+**Code — MIT.** See [LICENSE](LICENSE). Full data terms in [DATA-LICENSE.md](DATA-LICENSE.md).
 
 ## Built with Claude Code
 
